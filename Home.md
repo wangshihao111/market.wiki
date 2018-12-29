@@ -1,1 +1,4 @@
-Welcome to the market wiki!
+# 统一约定：
+后端返回字段：
+code:  0 或 1, 必须字段， 0为成功，1为失败
+msg: string 可选字段 请求的处理信息，  请求失败时必须包含msg字段
